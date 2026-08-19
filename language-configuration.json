@@ -19,6 +19,11 @@
         ["{", "}"],
         ["\"", "\""],
     ],
+    // rules for auto-indent
+    "indentationRules": {
+        "increase": "^\\s*.*\\{\\s*$",
+        "decrease": "^\\s*\\}"
+    },
     // start and end markers for folding regions
     "folding": {
         "markers": {
